@@ -1,0 +1,13 @@
+{
+  "mesh_id": "SWI-VIRTUAL-MESH-365",
+  "mode": "SIMULATION",
+  "node_groups": {
+    "ANDROID": 100,
+    "LINUX": 100,
+    "LEGACY_INTEROPERABILITY": 100,
+    "COORDINATION_ANALYTICS": 65
+  },
+  "consequential_execution": false,
+  "external_network_access": false,
+  "production_authorized": false
+}

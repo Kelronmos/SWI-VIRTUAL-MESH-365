@@ -1,0 +1,2922 @@
+[
+  {
+    "node_id": "ANDROID-001",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-002",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-003",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-004",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-005",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-006",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-007",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-008",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-009",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-010",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-011",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-012",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-013",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-014",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-015",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-016",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-017",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-018",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-019",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-020",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-021",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-022",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-023",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-024",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-025",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-026",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-027",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-028",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-029",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-030",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-031",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-032",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-033",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-034",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-035",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-036",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-037",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-038",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-039",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-040",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-041",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-042",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-043",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-044",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-045",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-046",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-047",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-048",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-049",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-050",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-051",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-052",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-053",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-054",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-055",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-056",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-057",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-058",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-059",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-060",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-061",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-062",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-063",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-064",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-065",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-066",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-067",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-068",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-069",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-070",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-071",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-072",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-073",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-074",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-075",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-076",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-077",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-078",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-079",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-080",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-081",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-082",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-083",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-084",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-085",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-086",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-087",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-088",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-089",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-090",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-091",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-092",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-093",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-094",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-095",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-096",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-097",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-098",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-099",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "ANDROID-100",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-001",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-002",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-003",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-004",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-005",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-006",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-007",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-008",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-009",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-010",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-011",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-012",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-013",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-014",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-015",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-016",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-017",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-018",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-019",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-020",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-021",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-022",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-023",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-024",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-025",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-026",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-027",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-028",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-029",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-030",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-031",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-032",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-033",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-034",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-035",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-036",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-037",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-038",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-039",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-040",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-041",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-042",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-043",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-044",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-045",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-046",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-047",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-048",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-049",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-050",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-051",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-052",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-053",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-054",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-055",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-056",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-057",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-058",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-059",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-060",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-061",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-062",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-063",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-064",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-065",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-066",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-067",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-068",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-069",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-070",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-071",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-072",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-073",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-074",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-075",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-076",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-077",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-078",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-079",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-080",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-081",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-082",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-083",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-084",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-085",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-086",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-087",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-088",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-089",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-090",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-091",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-092",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-093",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-094",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-095",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-096",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-097",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-098",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-099",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LINUX-100",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-001",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-002",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-003",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-004",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-005",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-006",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-007",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-008",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-009",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-010",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-011",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-012",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-013",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-014",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-015",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-016",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-017",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-018",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-019",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-020",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-021",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-022",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-023",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-024",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-025",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-026",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-027",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-028",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-029",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-030",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-031",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-032",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-033",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-034",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-035",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-036",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-037",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-038",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-039",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-040",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-041",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-042",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-043",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-044",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-045",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-046",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-047",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-048",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-049",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-050",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-051",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-052",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-053",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-054",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-055",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-056",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-057",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-058",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-059",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-060",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-061",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-062",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-063",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-064",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-065",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-066",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-067",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-068",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-069",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-070",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-071",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-072",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-073",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-074",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-075",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-076",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-077",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-078",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-079",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-080",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-081",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-082",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-083",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-084",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-085",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-086",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-087",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-088",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-089",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-090",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-091",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-092",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-093",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-094",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-095",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-096",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-097",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-098",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-099",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "LEGACY_INTEROPERABILITY-100",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-001",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-002",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-003",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-004",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-005",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-006",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-007",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-008",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-009",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-010",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-011",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-012",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-013",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-014",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-015",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-016",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-017",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-018",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-019",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-020",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-021",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-022",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-023",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-024",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-025",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-026",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-027",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-028",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-029",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-030",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-031",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-032",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-033",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-034",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-035",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-036",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-037",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-038",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-039",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-040",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-041",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-042",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-043",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-044",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-045",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-046",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-047",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-048",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-049",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-050",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-051",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-052",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-053",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-054",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-055",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-056",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-057",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-058",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-059",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-060",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-061",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-062",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-063",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-064",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  },
+  {
+    "node_id": "COORDINATION_ANALYTICS-065",
+    "observation": "SIMULATED_HEARTBEAT",
+    "timestamp": "2026-11-19T08:27:54.131866+00:00",
+    "live_connection": "UNKNOWN",
+    "admission": "NOT_GRANTED",
+    "execution_permission": "NONE"
+  }
+]

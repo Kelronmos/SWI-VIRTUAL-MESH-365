@@ -1,0 +1,3663 @@
+{
+  "mesh_id": "SWI-VIRTUAL-MESH-365",
+  "mode": "SIMULATION",
+  "created_at": "2026-11-19T08:26:53.040524+00:00",
+  "node_count": 365,
+  "nodes": [
+    {
+      "node_id": "ANDROID-001",
+      "identity_hash": "ea2cf0e61b5b0acba066867d815de2dcc8f7954854ea83bfbd6dcb4e19644fd5",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-002",
+      "identity_hash": "03c90be45c0bf6c32a045a451e7ac516b01601a2aa60a053690acb0c7ed18d41",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-003",
+      "identity_hash": "a810a5844d38ee01f02338a05df9885d513fa7614d5d07b2f0b50d41578ba152",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-004",
+      "identity_hash": "82543c6352ffd0d1975381a46a6d7860765e83ee0bab4378b3f37a61d4c016a6",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-005",
+      "identity_hash": "5853571c1d4ca8bcf0f3db89a4ae73930344f093117ef7d2f131027f52d08e5c",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-006",
+      "identity_hash": "14eafd40054a3c56347dfcdbe81b5f9525a8ba54e03f1e7fc146df0fba4e0314",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-007",
+      "identity_hash": "1d5ee71858ebb4cee7c00babc552548f9922c983d5451830932d033c626a1d5f",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-008",
+      "identity_hash": "6cfae44a200158c092a741ad955a83ad2723e87d88471b7e2bde34d5b8069942",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-009",
+      "identity_hash": "28c6324ca06d8a6bb0497c400e24f6a136d3f7498328885c29e220ec47c2b79a",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-010",
+      "identity_hash": "b11e5cf7362929d2484edd44de47eef014f2c3764caafda529929e7389935b7f",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-011",
+      "identity_hash": "0ffdf1ddf1eb7510d265ca84e8d48f9b1bd2587d9b9d84d48e7970741913d98f",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-012",
+      "identity_hash": "e907533c5e5cdbc6886e7d1a9ea1a0fe55ceeb4b39582ead861dfc582d4faa9d",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-013",
+      "identity_hash": "23b0d6f931cddc06394e776ad48de3afe37e849fe3c765bd32a415202f87cc28",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-014",
+      "identity_hash": "ed6baa2a935a82f6045263976bd8edac91d142774294df2c4e829036aa3414a2",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-015",
+      "identity_hash": "06f6f72e364181df2f9af26b486303c8c93f8f01d6e272d9e5db6d7777fb6ea7",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-016",
+      "identity_hash": "61c6b0ee159f7c12908df82252d42a03ddbbfad301ed74d03c2cad3c92a5e27e",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-017",
+      "identity_hash": "f9ada723bd90fed3730a43340a384bf991a86a67d5c70aa8fda4754562648644",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-018",
+      "identity_hash": "ad021357902316e9cd97ff3f1535ccfa22dc53f3ec6ca5e5f281adb7df3cf5cc",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-019",
+      "identity_hash": "2f40444a53fdf2c8c94b04df673b4282d38b660e41ecb7bdb392754020b036c8",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-020",
+      "identity_hash": "9ea03c59af66afe8ab279a42acb7f0b4a8109d04aa1ac135d253d739eb58d3b1",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-021",
+      "identity_hash": "65d77e82484bf991c6d62dc4d65d828b7d9339a358e4e2c96f3135db7aea00b0",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-022",
+      "identity_hash": "6d3c958285b6c1895f5cd06911d0e981dca210f390562f9180e085cc81be0be0",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-023",
+      "identity_hash": "f367b461d97698cc0cc0683914dc3a4e232ca7eb0b0bad55621e0fe49d382f3b",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-024",
+      "identity_hash": "c16a6252f2ffc64aafa3aef6d184dce8f0f407267c6ca27541ddd80f748da58c",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-025",
+      "identity_hash": "b5bbfac385cec5d3bd933b8b408acd38b9de44823e3df97ca048fe1fa0dd08db",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-026",
+      "identity_hash": "4e1472e298c6c1d50e5bf7178ce88f2cc4bdda42add7c3245a4dace9be2489a6",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-027",
+      "identity_hash": "21b7e69cb8effa538e94720948272deb79aa05287c104a0ac341d9bd38ab3375",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-028",
+      "identity_hash": "5bc0678dbe852aace5bbf31b3b192e909293d2175d05eb0f6547569aa540f5db",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-029",
+      "identity_hash": "7eff35123607864e135c18ff7563532c71ce8c1ed99c17e0de9388b827fd0186",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-030",
+      "identity_hash": "8c099a19db5a18af8a76254d4b56c041a362a30477507e7f73c131b2136522c7",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-031",
+      "identity_hash": "ad543cff3a6955b1c3d41f664b64caef93be94947960fbff3c42aae7522c15bf",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-032",
+      "identity_hash": "1cb73279d325737ac548242f9792e09e1502bcf0c369aaf21436bbb196d30462",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-033",
+      "identity_hash": "4ebb3aaab1e7fab239006dce17edcca35fb26d7290565ef75a1617888d88266a",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-034",
+      "identity_hash": "cb5b967ece6184dab019378f60990239f29cac674219e95aae6d79f6c995e008",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-035",
+      "identity_hash": "613b341204f90b75226b79d78eb741574900226a078224305f5de3a5244e8be1",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-036",
+      "identity_hash": "944497f6e5f8462ad6421e8fa756b224228bc1504f784a5f4efc616b3171992b",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-037",
+      "identity_hash": "8bdea0b30971ec8522673451aaedcd329e6b2f5c3cedf99f1e272ac50d3c5754",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-038",
+      "identity_hash": "6d118da9f916e389e281874b01536b6d98e13ad3b43aca9905484e33d3a2f9d1",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-039",
+      "identity_hash": "9f8e2a8415975fb0361d7f7342828bccaf872a0079a475a50b2f444e1afe9309",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-040",
+      "identity_hash": "d4a7485fdc02391e4129243f1f3118c8402db80298f2772056a4581c70072f89",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-041",
+      "identity_hash": "0b443dc723f66b8bc72b933b343c6dec2c5f542559a29744f75ee37606a51072",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-042",
+      "identity_hash": "dd795f9723bd845c0beaf093b4760e65616a9607a11b6f20ceef7e24652beb7d",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-043",
+      "identity_hash": "51764cd74e1893c181c29861dff0f294f32e1a390af060d25ea3b288f8887459",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-044",
+      "identity_hash": "02ed5c709fa93a2f4abb6c540efbc83a9a058c110940970cf3500b2391748b0c",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-045",
+      "identity_hash": "69438ff02c0584655824af0b200d8af75f228128070e23eb792f307c5114f50f",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-046",
+      "identity_hash": "3c9faea2675a8ca0ca8fd6d2db842da5f6295986acfbd921df565cd4b3e24123",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-047",
+      "identity_hash": "08e7fe4ff7b77f7192b5ebd0d54beeffc2e26f0cef4510d7cf5964ff541c7530",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-048",
+      "identity_hash": "5dea9995f18353c4fec4ff626ebaee64fcdb45bc35392e9eab8a893201d86ef8",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-049",
+      "identity_hash": "3efbecf9b234bc60f19bd9015e3cbf9c876ae373b6c65b3022c204ce228878cf",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-050",
+      "identity_hash": "ddd59b863e4ba9e0dc74361a8818ddee886a011e19af497d79ddd251fd0e77a1",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-051",
+      "identity_hash": "3aab5271929d9b467fc10e6b86f4b0ab6a17d272fab518d5ccdb4288f03f7d7a",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-052",
+      "identity_hash": "09817df3200cdd0a04be58ad85ea3f15a62ad04af4f6c273cb8d5e5353cbaa80",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-053",
+      "identity_hash": "d22920fcb26ef35e537d9540d05ba5225db5a5b80de5cd0ce17a3b00939978e1",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-054",
+      "identity_hash": "acceb727806f7e14f8d11d2bd9fc9cc313398a6705dab2d9d165e1a252682fd8",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-055",
+      "identity_hash": "d705550165fff3f7e628bbb355ff6778dc7b486d02c89fcaa3358110d6cd6f82",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-056",
+      "identity_hash": "11d64e4eae50ede62986c7173a6e546120088f782700f039476f42c7dd7ffaa8",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-057",
+      "identity_hash": "03fa0cff6fa0831f6857aa1429de0eed5695bce38272a34badbbf95d58d79a61",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-058",
+      "identity_hash": "97a13145aaf03bbbdaceac1492f88e6c399d929a2027bcc88d75c52e3b6c6014",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-059",
+      "identity_hash": "4f21180b1589a31c899e2ddd854f4222b1374895cf21f34523edf3b6393e813e",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-060",
+      "identity_hash": "ac974a3bdb18301e47a7cb16544fedaeed4c003b3019561a8670bb726703d6b3",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-061",
+      "identity_hash": "d32088af96b41a9075218cb47ac8de7d4cc683e39802bf5569d5ff15b7349866",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-062",
+      "identity_hash": "b74cbc872a5c008e1db4eda05abd3231346aeaa4b6e916d4928878e852e061db",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-063",
+      "identity_hash": "86c3478ef01601b87091fbc39ef2ad8f24a416dcebfa35e2a829dfd07ad9cdb1",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-064",
+      "identity_hash": "9be48dc627d25e62f5565bac7ea444ab0bf30b2365de81c6a1dfb9d4eef03111",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-065",
+      "identity_hash": "766d1927363f2cb420199fd09374aa9b5d7a7dcfe17276a9e129fc985bc1466a",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-066",
+      "identity_hash": "69e74826987b0dc1f1905cb8f7fcb089557d3a8ffb812df6f64430f08676356e",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-067",
+      "identity_hash": "7bfde1340ab61b1cb1c0099a118c363c90ee6559f3410336bace164862b9fda7",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-068",
+      "identity_hash": "875d218833e6738f3b40d3cc5f036202e5659a95ec27b7417b2f07bfb313a236",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-069",
+      "identity_hash": "ce110d30d3ef567404951cc7040b1666e71393c51f9f89d1e58d785a99274b4e",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-070",
+      "identity_hash": "725cb0b935973dc9229192cb841bd3778f245c3c25964fc81801f3caeede8818",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-071",
+      "identity_hash": "9c36a95599ea7a4116d6c6755dcde3514302fdedab96430cbebb54f9477e7661",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-072",
+      "identity_hash": "43301e891a477bbe0c44f936ce54ccd6e9885618a1ada84f303f7501f83215aa",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-073",
+      "identity_hash": "d4fca8d82e89bec41d4553d23a2650f51eb78da5dc9883e8422d1ed2316ef5bc",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-074",
+      "identity_hash": "bf6db34e8941fdf901b37bb2176070f9c466c2d119bdb097fa193058460d8c5c",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-075",
+      "identity_hash": "1e4e2df3ba85b1368074ba6350446232298cef23cb348eb9c431c0db976d9237",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-076",
+      "identity_hash": "343db7e249ce7af465ef783061be3f1bcf5d30a1dc89b112538a158b5837ed95",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-077",
+      "identity_hash": "c31be1a0d70906b75ab0f8760cab931c80c838ace75aac5042b74671cf78814d",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-078",
+      "identity_hash": "a02e62948225e9938a2389e57e1d45150cebb4fd72f27d2185f7ae234c7ef132",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-079",
+      "identity_hash": "ba0b30ae5a0a2be65766393cdeb5cac8466c38781d76f231beaed0781d30e5a4",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-080",
+      "identity_hash": "28703214782a94afd3a70024e01c95ed465a5ae56e6a44be94831e33b245c8c0",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-081",
+      "identity_hash": "7062f62122e354b7186b35c5341634b6d22762a9e79fdea0e0c3d76b9d219309",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-082",
+      "identity_hash": "f60fd70c0d7d9bd2d8a364b8ff45ce711b19d2d53a5c63fec93791c35753cfbf",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-083",
+      "identity_hash": "12ca76187e391dd3daf019e37f26441f289e8fdb118acb3ec752f6b52cf2a03b",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-084",
+      "identity_hash": "e7e685357edf35faa585d37d56f329c624b0292e8b7f04e1a042cf6de1722e02",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-085",
+      "identity_hash": "f60ba12106d29acbb73993985ab88dd6308b86ea1e877ebcb81713bd45fcee52",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-086",
+      "identity_hash": "3252beccb9465b9071ea1cbf658710fab0c7aab822caf7936f2d47084bafbd4b",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-087",
+      "identity_hash": "bae673ac2be53f93313ac53c0e791434b7d74e36a7a4adb0afa80ff9a5d21dbe",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-088",
+      "identity_hash": "19a74522ab0f28cf407d65314f0ad868409e39f3040e601a538fe98baa125bb0",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-089",
+      "identity_hash": "7b7cd2dda50278573ba075631d75e45348102c8032e820d09ed6cdf283f3347d",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-090",
+      "identity_hash": "fd9a8ac6557958df638a7a1032b007c74dc53da4f25d0308611cc537d3763695",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-091",
+      "identity_hash": "8c0b79c9f523ab1020eb201b8f814a42c5346559c581df4c7f89b4f531b85de5",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-092",
+      "identity_hash": "7c0ac2da52d3bf756b009418d15a9f4d883552a0f7adfe546e45b3e33a8708ab",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-093",
+      "identity_hash": "1aae7b2880345917f68fd00aed058b93dfee6e54c32ac3daf88440df941d5678",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-094",
+      "identity_hash": "8b0e08dbcaab2d24a07ca2a030fb260ea551b22d0ff30aecfc6fb8c203a61141",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-095",
+      "identity_hash": "c71cf56d5e200847fa28546b2ab496619a64bfef01f35a266e814105919e50c2",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-096",
+      "identity_hash": "a60628bc95ecfb791021ed4dc2e5f377e11e36beacb801648976998ad57c6a1f",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-097",
+      "identity_hash": "4ada70de5685f40252f7a0de6209b04d5988890c1255aaf50e3a68cbf50c44bc",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-098",
+      "identity_hash": "7885d042876e969492884923c1140216cdad026138ee165c7b1721dd77acc2c3",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-099",
+      "identity_hash": "68dc96834c822d367a23102fda08651bd34e2c4000cb03dc3443468ffa626d95",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "ANDROID-100",
+      "identity_hash": "327688dd5ca6fcf6c382e972a5e30c8cbadc6fab1feca4aab68f11ec02cf631c",
+      "group": "ANDROID",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-001",
+      "identity_hash": "1be8a8d4ae23e4b6cd3f9cb40e74f0e981b789701c866a09c74d6211ef3c31ac",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-002",
+      "identity_hash": "458ca2cd0260acb777fc20609fa1bc4365ebe42bdd24bcb0b424b16192d9ad59",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-003",
+      "identity_hash": "dca9f3f8fb917967c8a6526e4cecfb964677ba0233b2da48655ed9d317a9a53b",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-004",
+      "identity_hash": "d31d0aff4045015aca29cd13e1ce658ea5d9c3fc7f0039a062a462ad3414748a",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-005",
+      "identity_hash": "bd60e71f0c4e4a33720f67dce7a089f29738bb5a8cb395fe919446201e8155eb",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-006",
+      "identity_hash": "8ff664b21d06e35f602c587dbbcc5cd735a3a826f5ff4d44ba03aebd71c8a299",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-007",
+      "identity_hash": "2c345edcebb27d130e4b8352016923a395606d4baae178fbe62b9ed32c629063",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-008",
+      "identity_hash": "d4b1cc0f087487fea74cf87df67e7f75fa2d0cb43c257df3e93dddba53be2306",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-009",
+      "identity_hash": "72da0470d40d1f460170bedb73e90857ce7d3f32e445c7c7e2d4c0acded6ec10",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-010",
+      "identity_hash": "da0455e172526196fbb93b0afe62c76a520b12f719ca4ef706afd50f4290fb9c",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-011",
+      "identity_hash": "61042fefaa6be92829f31622fecceffb48aec8629dc81d6423f1f5fa6b4d49e1",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-012",
+      "identity_hash": "1c990794531c07b73d32071f5834fa3eb5c77104a4a1ca6c14bbc56181b46327",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-013",
+      "identity_hash": "f0adc8664ee01f029eb89ebd3f271a0b8048c2e957c325c7d62681010b2261ca",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-014",
+      "identity_hash": "b0ed3ac664a3eeb0fb66067d355caccda79ef74357db37081f103a45e5487cd1",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-015",
+      "identity_hash": "1ce5dc1cd023b7e0d08b08f8af431a221cdf61b9bad0397138cfd87ae6ae8dcf",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-016",
+      "identity_hash": "24299228f34d97aa38e838df3b9e6822cec63f8556acf96047ac2deb564cbbd0",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-017",
+      "identity_hash": "fc59595a387a23c2d74a0f99807c2ac41e0bceef78123a35c182d2dc213e92df",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-018",
+      "identity_hash": "b9f2e4263bd257b0dd76f3c4bf5cb572bc30aecded13d016e16d0dfd75951d38",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-019",
+      "identity_hash": "a47adf694db786ac3bd011080d152f4b1423e1d621ef5fec579c34d9c2147d3c",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-020",
+      "identity_hash": "03c09bb4bbb631064986918d66a625a2d786ab51e0eccd79014bdff2215526c0",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-021",
+      "identity_hash": "a581194289c18055a2ff042326ec4ddb529bc33025a68f3c526d118b05d28417",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-022",
+      "identity_hash": "45ed2ebb8316be71ea639f06b17b8bc98eafda89b070e32611b3f3387e82484d",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-023",
+      "identity_hash": "b878681b9c3dbe36d45ac68bc8ebfc65a6efb97e569fdfac4b6073c2646c22c3",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-024",
+      "identity_hash": "2803a939ffc96db056a3212e0f3308c10f6f9ef1e5889ac174c7f3502f0df32e",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-025",
+      "identity_hash": "d772ca8d3b1edcbd315a79d1dd820bc73aa1c4fec050231fc05f02688714376c",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-026",
+      "identity_hash": "3d94c1e9ea13e632cf8fc9a3491344efe598695c1bc5f5c819e5f6689fd3172b",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-027",
+      "identity_hash": "9061552f391920efbb9194f61e7b15016ec1b56635b7797aed637b73abfff6d8",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-028",
+      "identity_hash": "c3f1553272c8f99283b08bab83ea5e8f20a9aa2f25e69f0ddad707339632b0fd",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-029",
+      "identity_hash": "a65c753bcaba07a26d747787cd984897548b4eaae4414faa725191a5c23ec7b2",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-030",
+      "identity_hash": "054944075046ccdb687e15b31a78e72c9755bbc8498af094cb4004a4dd729ea7",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-031",
+      "identity_hash": "1fa6de1adb050233afb287c62e51e81da12b7ad66b2c70c011061f27db8d7203",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-032",
+      "identity_hash": "5b76d65cef1aa9a448707efe8ce265cc828c9d866faa93bfb8e8960f9949ec60",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-033",
+      "identity_hash": "8ca0fe1785d7e9e524914c758a641cc35cd3f42f50b847b5c94f621db21c6bdd",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-034",
+      "identity_hash": "e81802639ba6e925c9ffacde10534b9789b5a7ba4b5296c4288b6cafc174f064",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-035",
+      "identity_hash": "42346bb0077c294c77ebacd9c3c075d99a640e29308a536bfac6e2d20b83b7bb",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-036",
+      "identity_hash": "39555db1f0d30ae02383c803bc0e6556de43251a84292d826fc86c6ec19b464b",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-037",
+      "identity_hash": "6f8cdb7f19aef97bfdec13f6d9e9d94ec4ca8a6ea4a8c926326631754af95f19",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-038",
+      "identity_hash": "25c5d83ee95b331364bbdb8dbf7f15546222a4070669bf66fcb2631406601b15",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-039",
+      "identity_hash": "e99dffe87cfc0f2e4ed20a55e9dd5ef79d45906e0bb68fc57f81229fad48b10c",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-040",
+      "identity_hash": "f4de76d58763aeab04088f50617802a35810950b4934c15fb2f45aa4e73bf2ed",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-041",
+      "identity_hash": "7a23d38b301b3b6da8059e24ba859c81800c56cebfc94714fdba79c1958dd968",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-042",
+      "identity_hash": "daccf0c4ed673a69821b97e5a4e907b792beaccad2ebc7a04b3d6d13050059dd",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-043",
+      "identity_hash": "d18d2b3dcaa33e23d8c4d2340afa0f45b9264541a8676509131798629f0389f3",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-044",
+      "identity_hash": "b3085d9929d93133e44d9c82eca2522c7b0d353d291eef4b4ff182939701deb0",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-045",
+      "identity_hash": "79cbec2aed3853b7606a1bf75b93a45ff15391ad86d5f27557633750a727c000",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-046",
+      "identity_hash": "de52d2a141df03c42f36c0b96bd53023bc2fe4c33368547cb90690a5c1f474a4",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-047",
+      "identity_hash": "6f3d1f8cdbb8f64a5d233ec21c88ab3e715682f5d13177d6ed27b474e39e0345",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-048",
+      "identity_hash": "f81c15f2d35e5c00f1b5f84acc0250403ac15233be8f25a05b177ba4d15fe447",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-049",
+      "identity_hash": "6d4cf03e7b78505d8b206de2bacbc2efe11307c765d36f0d061c03e003976dcf",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-050",
+      "identity_hash": "e510df5fff13b43204fb1a4f2de25fabf0b0f7448b29b357a19d072cb0c2b3cc",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-051",
+      "identity_hash": "9ba8666075b486adf20e3eea6434b7f794acbb3a188e09dbc4754e5f2a9ac5ce",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-052",
+      "identity_hash": "4b361ad03aadaa5cd06fe998b12870182563a89cee86a6c6490c739ca6cb36ac",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-053",
+      "identity_hash": "d9134e386ccbc8947a6843d566bacb2a371dc3db1edb2e8dd90608459d48045b",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-054",
+      "identity_hash": "b3250fa3618b5a39914e6159bb040cdbe78107437d48bd0358b18cfdb9c4f847",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-055",
+      "identity_hash": "0d12b4da1e1bebe1ca94a35e979fb9fbb6584f97d84b11959899e76bf620c535",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-056",
+      "identity_hash": "3715db6879954c1aa3e096cf383c7503142a30b1a8fd2147a767bc892ce76de4",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-057",
+      "identity_hash": "91b841beda3b01e775cea13df035400a26f7d74f1d99a63863fa661af3f6cdf6",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-058",
+      "identity_hash": "2366a21be1bd1ffee6f77a5495e0409ad7d27f61cdef7a1f7a6e7887b5fa7411",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-059",
+      "identity_hash": "6c60205e3e32fc6a5cfcc3ef2d3959b415a4a7a1d45c22107779dd00e9bca450",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-060",
+      "identity_hash": "329886e2c01b4ae711ca40dcb951387260978573a96aca55fb74e4e0de917c9a",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-061",
+      "identity_hash": "ffe0b974277a57dfb4fbf99c05685672e52ef246af93c7b21e280289da51aa8d",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-062",
+      "identity_hash": "90d476aa72db567dbf7ab9256fcd76899c78ed2625760b29a8aaf90ef430ac2c",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-063",
+      "identity_hash": "96a20e732b590d397d734c13ccefd0ac8c94b91aac652cb6b4c40a8c8e91284e",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-064",
+      "identity_hash": "41961f80a2ce202834cb3aa2740658bbdb007a4529e794a8572b47a0b345e7e2",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-065",
+      "identity_hash": "52215c9d5dc881edcf368b18e8a2b40d7355f4b119579f84327dfa9f63262dda",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-066",
+      "identity_hash": "fa2450c1fddfc0836d8de66d64ad9442d980b1733bd47a2debbc5d821ab23542",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-067",
+      "identity_hash": "bfc3bb99f38c0f11a2e5e24a689782e967f17aafb386001b94b209295920a367",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-068",
+      "identity_hash": "0afdf7e70430a261d8bb87bd85a09644e878d2b518d9c12a2b92371dfff13476",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-069",
+      "identity_hash": "a4688946ac43757c4067c3d88027875be36050da0057dbe23630071cc8db3f73",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-070",
+      "identity_hash": "138485efcdfe31278835708a92d6e3dc2372ffbc6dca70a01431f60d4348c745",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-071",
+      "identity_hash": "9d8d11d30ccfdc4f19e54699e009172cabad303a795a30b64d09abe8073f7869",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-072",
+      "identity_hash": "fb88fd6f1db7ba808eddf4b2b2d81375b1ca68f5a1bcc8c6d75b9424459e03b6",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-073",
+      "identity_hash": "14fc68bfc26202f6d61fabcb1ea0400523349376b1b4bb01edbe471a195ead22",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-074",
+      "identity_hash": "e55e2d377a1f68037d7ea462f0b465315d9db3533ebf81e3ed4c5a130bec1a1d",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-075",
+      "identity_hash": "a950d70ba56625d64ef922cbe1e6be3080580b915ac61d9bac384e6de91ccabb",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-076",
+      "identity_hash": "50dac96ae74885316414fa727384afe45b7679f9df00a59001a510be1e93d1b7",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-077",
+      "identity_hash": "d8cf8189b1be59ae10fb99ad0a25605e3abeb8f73e0901638f8ee0f22be71562",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-078",
+      "identity_hash": "6e90459eeff145513f575073fb0315bb1e73fbe2d48e29131eaf67ad118f25f6",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-079",
+      "identity_hash": "5e31016a2b802f283d4917536e67ad89d1a9c81318ae7c454a746c4089ecfe84",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-080",
+      "identity_hash": "af77fd29e08f2a3e953d09464dcde604ba75d81bf9db025a9b198b22fbaa7dfe",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-081",
+      "identity_hash": "d0124ee8b02b8b9f39a804f6b288207fd49854fd5e0f4b720df200f4ae832b10",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-082",
+      "identity_hash": "e8d1f0ecff37d45ed82f1c5592f0425a0998ad1835459092531c63d51f51bb44",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-083",
+      "identity_hash": "d85b3d06cb839c1f5503fe95d5395c70cb808218baa04afb8227fa705f917496",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-084",
+      "identity_hash": "df2451e7fed36353cff078d830b7bb30574cf070047af924a93064a76588f8a3",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-085",
+      "identity_hash": "a5f32b1886cef94af2c9d5fbb87accf0bd27e3e191ac1185d4e9f0846ca19b95",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-086",
+      "identity_hash": "1bb5cdc8596f64ee17b2055574d7fb7026211f2b9a0ad920924d6faf50c9c2b1",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-087",
+      "identity_hash": "8d73aa16e0461b19194fe153b47c61b390094c35705c55aa50d93ce072ac994c",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-088",
+      "identity_hash": "811fd0e455485d4416915034947f3a04c5a8ebaabc41cf792315287a479c6a26",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-089",
+      "identity_hash": "79acd53e98a897b61fa418f26b65bbc9f58d880056b25c8e6b75ca414165cc3c",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-090",
+      "identity_hash": "6e23920099390e6f9ac1a47f33b1b827c8b7cd93fa3d2d92181cc94b6d1a9981",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-091",
+      "identity_hash": "edc7b7cb4c7ddf0a030f40db2252d8a25e6b64b3583e3aa2579aa03a2044e913",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-092",
+      "identity_hash": "2f55b68325795895172e196ba0d7ab82f19d99dd9647aefb8aeab6e504af1c39",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-093",
+      "identity_hash": "587ba1eda8dcb3eb13f46f2e3b0ce9ef010c1a27b1838db3f72ec9cce8ddd2d1",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-094",
+      "identity_hash": "cdb39d4a274e70fe924ff86f93063b57b080f0c14c14bfd0bc3bb46f1773e798",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-095",
+      "identity_hash": "7acdf212eb9606c27eea0cc86fdbdf0a2c37732d13f4b03c913712d30f9c5748",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-096",
+      "identity_hash": "28fff4c90856a1a705056525323e42cc50117295ccfbbcd1df45adbe6652e437",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-097",
+      "identity_hash": "03050bfd79067446cf0f3b0e3fdc66ed8842e313e53ac8a53eea134b589cc682",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-098",
+      "identity_hash": "29305a2e80a6d145a852d7249a14ba919cdb67765f1d8c0cb9b7b40003ed7e59",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-099",
+      "identity_hash": "fc98589e699e142ebe441c4f29365333d991daeeaf314cd4f2576f8d0872f43d",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LINUX-100",
+      "identity_hash": "966a98f3af1ebc5e8a8386e87f9ef125a303e2b6c776367caa11b435e83f8c41",
+      "group": "LINUX",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-001",
+      "identity_hash": "27bd812035d52e0825eb19053e7e2bb59c292ce2de66a63a746284e19c91d89e",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-002",
+      "identity_hash": "77b0838ff2815ce8c92f7c6bad29d6e40c0f1949f747075f2bffd2bb3c1c83ae",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-003",
+      "identity_hash": "70f963a7910fc9bef238653f0c99b6b4061326a3c9e706754ae0f6aacc55face",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-004",
+      "identity_hash": "e42d42977844c40a3e7a902cde006a7fa74f825a74b5d1938fe81b913f48c5a9",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-005",
+      "identity_hash": "ca437384b96457498f76951edbf89f4e8f6eee5233e76faf6fa1d5beaf1fc5d4",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-006",
+      "identity_hash": "4d19c8c5f5f11e665c4dea8ec7ad0bb2e621d2d5db4faf1f800fb2b3f5ae9963",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-007",
+      "identity_hash": "97e731b6bfb5988128eb3534a326f535b94294c255ef0998e56c5615f194da6b",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-008",
+      "identity_hash": "8a7b1b16eab999549cc7ba37a5fda7064bf45f6ec28880561c12711133d9af51",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-009",
+      "identity_hash": "dbde104e33ec2beb451457c71aea40bb5defbc48e2ac191e17967783452bb39c",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-010",
+      "identity_hash": "cdfe38597c667e3772705e80df78b5f27cf7370766c5a167f7b6bea45f8422f1",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-011",
+      "identity_hash": "0a79c1228c1cdfe6acdc7c0c1d625881eb8684309b14674a62031bbde2fe980a",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-012",
+      "identity_hash": "e558c236ba7c7b4a673b5bcd697dbce4994839e5c4e5b06ba9d050d9aee93c78",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-013",
+      "identity_hash": "2fa0d9366c1ed9e27ab1b8d2ad386484a4008203531a4cbfe5b31e3a70c61e53",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-014",
+      "identity_hash": "5e885da4abb7cc146c015f80eca02729c00c815e9990ba2e68b32f9de45fa9a5",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-015",
+      "identity_hash": "75b606286539179821054031c7685e9a75b29a808682bcf5e2d8f10967a2483c",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-016",
+      "identity_hash": "c7fc799478dc6b60d72cc09ad799b55bcce7deda29ef4c35a0567c81d03711b7",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-017",
+      "identity_hash": "6bae85ab8e9bddfde14a9119649cc9b5cb2ef45e987d1bc254dca0273259ca4c",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-018",
+      "identity_hash": "0fa2383124e6e1ac5bc25802bffb071a4ab8f9d55056b69a92b344060bcb3031",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-019",
+      "identity_hash": "b2a42c0dbe74e0b41a34699a71b32dc43a807f86e122ba12619f8ae200f1715e",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-020",
+      "identity_hash": "3d17c9c116502c34cd62384511e92f24e4bda39071008f578c4696a40600f786",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-021",
+      "identity_hash": "abab66d22cc44dbb6bec74ccc4eef51875ffc477025e8a7e3355bec1a07b28e4",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-022",
+      "identity_hash": "339aa98c8a7796d69ca626edfddf6d6e5578236b6e7949e6e4b253c19914b60a",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-023",
+      "identity_hash": "750801c1fe3b46a0080f14e315e92ed20b2d645d856e1813d2eadd7e6eddb4ab",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-024",
+      "identity_hash": "187f40ef685a5ab43fc2ae5c021589a33dcc2d5a6092d21928efd3befc2db636",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-025",
+      "identity_hash": "8f4d063ba5377f2ce9e2231668757c800de49d75fee430da541a7b51f47c9483",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-026",
+      "identity_hash": "3318ec27738c0ccb7496b41f6883c476cdbfc6f82a385ebca4700f3894fedcd1",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-027",
+      "identity_hash": "31897912978786b46aafab561e43feff83071b50c0617e08c7be4d5123628720",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-028",
+      "identity_hash": "ca5e9e5741a03dc7bed164be9e93b516767bbad38bc6bb346013b691c315ccf3",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-029",
+      "identity_hash": "7db6fbaf01a2b6712bc808d3027aa9bb32f91616380521b049939635d632025f",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-030",
+      "identity_hash": "dfc4c6540524fb1108cba8d919dff497f2fa4de73b6a6c33344e244cc13778fd",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-031",
+      "identity_hash": "4f36ef58e29c3ae3f3c16032ed8870df43d1b79337e660cac9077e734b5a4057",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-032",
+      "identity_hash": "f3065e5ff5be9495f871e80d04bbc3b3f527266f355c73e9a8ccc177fa55b91d",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-033",
+      "identity_hash": "122e6f6a55f49c4e596ae2b2f706442b427b5a5cf6df3b27f2ef0ee713e148a5",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-034",
+      "identity_hash": "4ea53223314df4a257947f243f4122f1dcb2724987e2c19ac6826c711f9ce313",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-035",
+      "identity_hash": "03183d55c1a8da81cf0f8e1d1e547e7cccbd68b79f2648ab6aedcbaad08768d9",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-036",
+      "identity_hash": "a1b1f0afab07af22843d28c7739cc520cd631de53c6e80f5e5a78eb3a270c172",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-037",
+      "identity_hash": "b3e69c99aa3bb4c31bbe396a86895db9834a26cbc750d3692635da74722f0e1a",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-038",
+      "identity_hash": "75c6ef4905b2e99c948a66e13bba3d6dda62f9d3aa3db36b8daf266275167cc1",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-039",
+      "identity_hash": "6fc86075f1fa513d20a9278d54e0b4515d8bc49781102529c41d4bb4b1f9d80c",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-040",
+      "identity_hash": "382f609413bdef67ba7389ab8a4711649aae38c84a6004d92e6b6f96c9cdf733",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-041",
+      "identity_hash": "c85060d252b6711855ea232b5b5d956e43953a3e20683a5918b318090e75efba",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-042",
+      "identity_hash": "a18be6084181dcf3f3f8d733f17aef504be4d96414df8bdb5a7bff79360c4ea0",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-043",
+      "identity_hash": "78633a9ff26e6ca17e1879df9599902f06f499701e426c15e2e64e81de02396b",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-044",
+      "identity_hash": "3b9c6ab88454f3a58b34b2789164f223cccd9162e8627d58bc33af62319121f3",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-045",
+      "identity_hash": "0d9e15440ef6f9bf47e0f3bd98cbbe1800d6402abef87103ae83d515c864216b",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-046",
+      "identity_hash": "c0b7d94b9f811aef9deb4e74dbf7a62cbe45d93d5b7bb300b66dacc8eccc2e9a",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-047",
+      "identity_hash": "a8d69c1796526a865ba1a0981f9e993a6f9f9636b09c424f4f5504e58259a7ff",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-048",
+      "identity_hash": "9bbb03c24b20add5305ecb452d8c2bdde14eca154cef142e2ce864db6026a61b",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-049",
+      "identity_hash": "e9f40701cb7047948bf69b155a7cfcbf36c1a7bc87233c83fd832519023cf4f4",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-050",
+      "identity_hash": "124d1ae17a3481c7389a06c0a14ff1925ff726c66f7ff59ce37ea976f4432e19",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-051",
+      "identity_hash": "d0f5301616f8ea4cbbf8bb3ff62ce5f9c8714dada5bdb9de9a6bf1b8d7f487e4",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-052",
+      "identity_hash": "eae44f47c73e05705b2c4c849c5d2d2e79557201fd29d65e1a85601a5b369824",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-053",
+      "identity_hash": "015ac87f5f14de7bd36bbaafabafd2e8e73d668145166be27ba2995a459dc966",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-054",
+      "identity_hash": "097da4ab3d9aa1aea66a53e785237afeeea7d84aaf87f492a18132b08f466b35",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-055",
+      "identity_hash": "ca5d8495bac5da5c201bd0febfbb4c077034fe267fd142ea9ef33525051ffb3e",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-056",
+      "identity_hash": "093367904b3134b2f465fba53bd1fe6b478cf0b563ea17ba74898c98ffb8b944",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-057",
+      "identity_hash": "fadf1f95a35ed6b8c99b73bc5fb919acea66f4887129d02d33fe542fdc763787",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-058",
+      "identity_hash": "db0804fc6d6b24898a5975c132495b36956274c968c1a244c2a6daa4ed54909e",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-059",
+      "identity_hash": "ad64067a668f4313102c517d178297e96968d0af7b005981b6251e5781dfacb0",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-060",
+      "identity_hash": "2eaebf4b7613e33ab2b44598d00d8ef40b1fff06e21b4e6afa8b7f87c7da8e66",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-061",
+      "identity_hash": "5b365f7ed56e998b33e4d189896999dfd89763117f23363bfb6a656d65d01f17",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-062",
+      "identity_hash": "229e6da6a70c6cb0645e230f8cadc0ba9be25185ef6013559386ccada17eb5c8",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-063",
+      "identity_hash": "c5360e805dff016059fa7b95d06451e421fae0de1a5c5240ac98d3452c1ab018",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-064",
+      "identity_hash": "229fce65b99d21a157452e3ff757ee9820e5535d64b0eea7000d0edc3684d6a0",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-065",
+      "identity_hash": "3842983a1a21bf8b6429ca4d26a6238293f3100013e78f52bf1e6b434ea3d4ee",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-066",
+      "identity_hash": "d61ab0d1078d4d6cd20df46d1dd6a86009249b425858052dc9b6249ed309628e",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-067",
+      "identity_hash": "dfd7fc77b02b3fb25fc33d0bc42f150ee7988ad8bc483ef710a06b930dcf37e9",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-068",
+      "identity_hash": "63a1a434313bcd277018d6b439b0eb3785cf0c40af27be4904ab5e01b037ca12",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-069",
+      "identity_hash": "a74a9b61c593bd428fedeab5fbbf693bc5cbba30d49a91e5cf6c52097f171c86",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-070",
+      "identity_hash": "8319802a192ed9a5e8a4fcc78c91a0ded800971dc16a6394d5b86fd24b77d557",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-071",
+      "identity_hash": "c08fb9abe4b5fa379b801ae1a754e12306cbcfe00c2e81ea5c27a454340dcb11",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-072",
+      "identity_hash": "5fdbd049dd5e8d0071b30826ea172617292b5a973cbbdcd19fb171505165a4cb",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-073",
+      "identity_hash": "b03b83875114a7c24e15d460be9a1f6c854641af59029174b791795395983e59",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-074",
+      "identity_hash": "d075b5c4f53b17981b5c3a10c69a6aaf01e23b83858ba7a5f2caa861ef1deca8",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-075",
+      "identity_hash": "78a611334728a5a849b1947faf64729f4968b5aa475adaa8996728081f53e446",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-076",
+      "identity_hash": "27ff3b8a50980b0afec31319ce6f1c9d7e587308ecb3f52e73fe203f6e2a7773",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-077",
+      "identity_hash": "82bf5caddd2082b18cf7c82a27f83468324f56c1f104f7034cbf78498af2ffcb",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-078",
+      "identity_hash": "0632f5f7ce624cfef25b5bb36272f4b7dea0eb0578e0a0571617405bf9216a37",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-079",
+      "identity_hash": "a0b98f3bad77f705df363cdd42b586a03c0bb6667153af4c5c49ffb511270d36",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-080",
+      "identity_hash": "c708aa6c01a07e317dc733d591c34fe3aae026d884826203ae6b3ebf3b181227",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-081",
+      "identity_hash": "54acfb39851f0885a3b79e3b38d605c72b49694fa7e9496de6635c501f07fc8c",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-082",
+      "identity_hash": "1230af856763aefb35c50e3b8842c99c6cae88013a51b77dda6dddc605fd8176",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-083",
+      "identity_hash": "9476bf5d224f83198f3f9376a3600f8f442f34b4b7dbb5b9d3009006f88dd455",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-084",
+      "identity_hash": "444f0b3a5c83a2156d1dda23ce42df3a9e7f7813b9a8b2a1b95c658e5cbcc9b3",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-085",
+      "identity_hash": "d934c9a557384de534e607d2f1ba3ac259657a1800a2e839fdb3699f5bef0f3a",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-086",
+      "identity_hash": "dc0fd408af259444c25e9820f37ab71f78c8d2dbbbc565346a4b835be82e16b6",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-087",
+      "identity_hash": "675b41bbadc7ad32675bb3dbf970655668691e41b733492022c1e2f657278c71",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-088",
+      "identity_hash": "e65a61bb48922a037d845cc8f06d53af68beee939eb07f86666ff8b556fbc2eb",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-089",
+      "identity_hash": "9ad986d3dc82ef3f5661ac96ee6268cd5eb0b87b7bc51e0f3ab0136ad507166d",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-090",
+      "identity_hash": "510c29e29def8b70628b90d9bcec9390a6990bf72fcdd2265fe2c5883c61a25c",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-091",
+      "identity_hash": "7b35e0ddb84dfc4061176f2bfef6ab317c76036f21860e411717c057e4a8d2bd",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-092",
+      "identity_hash": "c4c3f6b43a9591112ff6139bd5fb38e9c2896093881beef5e298d904f3583628",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-093",
+      "identity_hash": "e24fe22fb0878fca2fbbbc10adbe97bb1661c661a352e509bd157b79349f28e4",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-094",
+      "identity_hash": "7f2b62a1f85007aa2b722988c002c50aebba36b273d150040ae61966041cf193",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-095",
+      "identity_hash": "939b8d17686ee59d9625326bfaebab975d6af52e9b6ae0b2cf8c26bb9384ed69",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-096",
+      "identity_hash": "ca772bbeac70c192302bf60045c955cd55d0c6d0b4f0882d2ff03bc414c11632",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-097",
+      "identity_hash": "12304b6d32a70d541f8b0a863c79418a1ef8f72f2878b0282e79f21e0d52f82c",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-098",
+      "identity_hash": "89a12dddaf6cd9a1a98b91e063be5861fcd24d70e3d9b139f0adf79b39c374fe",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-099",
+      "identity_hash": "5fa294f31da0134c8ff9b867edf534d66774e975449a75f05069007a17dde0cf",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "LEGACY_INTEROPERABILITY-100",
+      "identity_hash": "b980a04065d13199aaa936b56bd3d48de44aeb7565d3daa6a9252369c559ecce",
+      "group": "LEGACY_INTEROPERABILITY",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-001",
+      "identity_hash": "d2c6de68ef171d103ba1730c529ef4a45cf5a23993ae7c0caad81a701ea3b3e7",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-002",
+      "identity_hash": "34e2196b989dacda1067639ee5b8cd171e2d64c440d18221c48c84ae010441e4",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-003",
+      "identity_hash": "20c29a7d0a04e522bf926f669848e1d7f4ac3ba3023e14b1ad5a9f60a0341c58",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-004",
+      "identity_hash": "65b92e623d6634a1ff80509e197535082b85af814067916ec994ba489e742f5a",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-005",
+      "identity_hash": "592462278c4af8adcddb5443656101982b056b9d026f6dcbd59da6ce2b6830c1",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-006",
+      "identity_hash": "14e8f8e60d153c27ea19c09e43a083938db6b92fe84586073d1bb3b5e47359fd",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-007",
+      "identity_hash": "8f30929830fc5dd6768f0ff6e5ede3c5df2745652ef5f3b161f730305e4d1f30",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-008",
+      "identity_hash": "eb638d450de86e91afd7331ff1a05cea47e4ece47645fb129343ac97cac35338",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-009",
+      "identity_hash": "bff1b518a4b2e08fd4c1b1fd731dafd2f9156865cdc60321964a4a570051a254",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-010",
+      "identity_hash": "6243baeff12741df0ff4147dfbf42e90722b21dc35a315e76f0dc0155fb89c4a",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-011",
+      "identity_hash": "940795838ae768838692f858f86cbf76dd9d2a605b931fdcff91ed9f0a903cbd",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-012",
+      "identity_hash": "f4fc832d57ed65b81206de15c9ab051d046591654935f59fd31b866ef45a4069",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-013",
+      "identity_hash": "e90f7e4c3a8fc294ef63a5ccf8172fcbb33f863d4b25681be17ef41801144488",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-014",
+      "identity_hash": "50b96e88c6d157ba59c606f768b9d9a9d2b7702917068afa4d6ae8a06811ae4c",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-015",
+      "identity_hash": "0ff1cd1d5694ccac6a07f23c8ba340dc4a852c9fa67aef61f31ac67f1db817d6",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-016",
+      "identity_hash": "497de801f3664e392202e8e6522f669cc3f69c87cfcec397f51d60de1e3b56f4",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-017",
+      "identity_hash": "a001de00ea059c7ecbb210e38e8e775d5cab342dbf20b5184cd480d452e02e1b",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-018",
+      "identity_hash": "19bcee24e2cefadd9351278c2bfe956730b73f537e4a0731477478d48c5101c6",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-019",
+      "identity_hash": "0854ee49a718f2a0a0b6f0c6dab9d26c3ba318e028981ff5fb779340295dfc03",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-020",
+      "identity_hash": "4d897ece3a7b519980c2dd23eae3c961da27baa82021e5f9a8224ab8e6fbf413",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-021",
+      "identity_hash": "9fcfcb15dfffee0d9b2d5f5ed8cf36bee97f672f3e7889b53c4dcb9390d5102b",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-022",
+      "identity_hash": "f80a041b11169fdeb3bfaca4e36cb68eb71031fe6790ed36a165e8e761966673",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-023",
+      "identity_hash": "524a1d578fe89ecc631d64159b67740ba2a13d50abefa95f25640a5487b93e5d",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-024",
+      "identity_hash": "3d3776a1719fa33aabc9adcd02c98e125ab598bbbb81172e6798055b96e59128",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-025",
+      "identity_hash": "0d8c516a72761067fc6f68a00e60d93edf2b66fa0782ab1a4920b1625f3eb856",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-026",
+      "identity_hash": "bee7afc58d45482c6594b9d4a627822045af6ec61a70d2b370b10f6db682c1ce",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-027",
+      "identity_hash": "96fd11ce0034d821adeecbcc3b02e1a42a12eb686246c9e9a5e8b5a4204f5f9e",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-028",
+      "identity_hash": "daacb3466a4873f0dce19b53a41198f007650b89dedb29855ea83918ab3b41dd",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-029",
+      "identity_hash": "22360ce862eadccdd362a236143f7c55c45a28afeccccd42cdc9eaa296b04ccc",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-030",
+      "identity_hash": "aad580f640151e4865e79e187cb409f8e766ba3eb84a0ab1a9d06b1ca787bab9",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-031",
+      "identity_hash": "52f206820bfbe6fb0002ec8936f9a4122536b2f5c59b2ba337feda3fbe0fb401",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-032",
+      "identity_hash": "1b48e7deb6c9976fb2a7ee8655d907736f0aa56d0575f904f12bae677ef2c302",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-033",
+      "identity_hash": "f72f458cd04cf81ac31b3749fe84711e60769732e0509daab763cd4b7315786a",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-034",
+      "identity_hash": "43ce8eac5c82fed4ec24518dd3b60c05a1f9788355e02e9ead398d601ff7a5a2",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-035",
+      "identity_hash": "8a92458b04118ac0cf5ecc5f8e2fd95ab326a7efb92a522104ee1b94ecbe0b38",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-036",
+      "identity_hash": "dd8865e60e734ce0b0d7c6b2dd7b840c321303685a67dc2115aad3113619b5c5",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-037",
+      "identity_hash": "05406343b052d632cf77fe6e771ccadda4cc1f88745098fabdc686fdcf230d08",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-038",
+      "identity_hash": "ddab7b6e30b73375e3c7b7b9d432f6b891101ac9855d7a3fdbd3616380afef94",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-039",
+      "identity_hash": "72f73ae32f2e0df1caa59169c577bfdc1ea22a31f5ec7d1fc4085c5a7d2bac2b",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-040",
+      "identity_hash": "a8bfa65d785474dcb8115c5f2fc4f1b308e4108704c8479c2439821cd97fb9d5",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-041",
+      "identity_hash": "e34564b366d1d675e012cc14d1f55e822b96fb23977ae9c991e23f204bf594cc",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-042",
+      "identity_hash": "483fc6587303f6318d4c8a49cbf33df2730bee99dfb76cf3e139013667b6ffd6",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-043",
+      "identity_hash": "dfee6856631d34a2fe2d85f3413ac9f1173fd8ee9b36a8844b15096754f4a779",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-044",
+      "identity_hash": "fa393770cca95db525cf09e05352721e23480aca484d1865c1f6f5a62c396702",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-045",
+      "identity_hash": "c426ec74cd8bbcc99cfed2b283e61449edbc9d399cce47efbd41849f2d2bf0a3",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-046",
+      "identity_hash": "82662473db8e76dbda08105da553e1688d931abe9512f43f675f30a64175c37e",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-047",
+      "identity_hash": "525de612838134b1d9871835132a33ac97e846b2eee2d24b7f02d76d0bf6afbb",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-048",
+      "identity_hash": "d03ca283605c1e75488458229f72bdfd5f21fd676a5c032167510121d179d903",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-049",
+      "identity_hash": "21d6cb2fd293ece13eb5498054b48079b08b1128dbfe3a03d2f764a3018a4a33",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-050",
+      "identity_hash": "dad86b2f93826ff823c694beb500bc4800c4579b6a1ef072cae86014fc0d0049",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-051",
+      "identity_hash": "83965a534676d35df50fc935ff9d455ec9c2ad4c1f9d50aa3474bda9bfa7dff1",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-052",
+      "identity_hash": "805e452c95595db58e749c4a8db5d274a5ca5ebc2e8ad9f1d9258e0c344cd0b9",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-053",
+      "identity_hash": "73b99a454220833fb266461df382de5bde9d829df1d9b9a3a860f2e3d9df4560",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-054",
+      "identity_hash": "349b465d8250a66586d80b604e28871a421e749bc7ae4b85616985de223d1515",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-055",
+      "identity_hash": "671a958eccc9001d64a7a5fa1d76f8846804ba0dd167544f3a5e5faba02e1c23",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-056",
+      "identity_hash": "0652acb286b80b5647c772ff2faa5dff7e6a375a74911dac2c81f67b66e7ede9",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-057",
+      "identity_hash": "ce4516cf01297d84a25f7e08ab8efb0c8511cb006e4d8ace3c633ac408924c2b",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-058",
+      "identity_hash": "3c9c56bb39532cbf34839e14633837a5ed750f4d467b9cc52188a5c742e07d83",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-059",
+      "identity_hash": "7f83b3912210c573ebc31b8a49b23efa1f16f4d0b34870ddd4a95fa9d971cffe",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-060",
+      "identity_hash": "589c67da024ee0d3b88d7a237a5356105ea35291cadffdb88ec1f754bc13dc22",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-061",
+      "identity_hash": "cf83f1f467efe05b6758cfaaca509060443efd30a75ed7bb06cda385c2cfc7ac",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-062",
+      "identity_hash": "25fdbc47c281b0e541ac9090feed22cc3706ce2810432d50b3d8b91f04484f8f",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-063",
+      "identity_hash": "5d1e8a2310d07c3eca81efa574e960ec2ef4e3a58dcfee4ca183f7cfb043ffbd",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-064",
+      "identity_hash": "06c7ad545d0c709ee93f1c813669848a72254224e96593ee2c663937d1719f02",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    },
+    {
+      "node_id": "COORDINATION_ANALYTICS-065",
+      "identity_hash": "8937bc1adc465c1ed08eafb5ae94d326aeebd965264c55c2af67d25b0bc5c5c8",
+      "group": "COORDINATION_ANALYTICS",
+      "mode": "SIMULATED",
+      "admission": "NOT_GRANTED",
+      "heartbeat": "NOT_TESTED",
+      "execution_permission": "NONE",
+      "timestamp": "2026-11-19T08:26:53.040524+00:00"
+    }
+  ],
+  "security_boundary": {
+    "external_network_access": false,
+    "consequential_execution": false,
+    "production_authorized": false
+  }
+}

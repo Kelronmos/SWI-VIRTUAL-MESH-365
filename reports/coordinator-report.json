@@ -1,0 +1,21 @@
+{
+  "mesh_id": "SWI-VIRTUAL-MESH-365",
+  "timestamp": "2026-11-19T08:27:54.131866+00:00",
+  "mode": "SIMULATION_ONLY",
+  "registry_nodes": 365,
+  "simulated_observations": 365,
+  "group_counts": {
+    "ANDROID": 100,
+    "LINUX": 100,
+    "LEGACY_INTEROPERABILITY": 100,
+    "COORDINATION_ANALYTICS": 65
+  },
+  "live_connections": "UNKNOWN",
+  "live_success_count": "UNKNOWN",
+  "live_failure_count": "UNKNOWN",
+  "admitted_nodes": 0,
+  "execution_permissions_granted": 0,
+  "validation_errors": [],
+  "registry_integrity": "PASS",
+  "production_authorized": false
+}

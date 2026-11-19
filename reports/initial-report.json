@@ -1,0 +1,17 @@
+{
+  "mesh_id": "SWI-VIRTUAL-MESH-365",
+  "timestamp": "2026-11-19T08:26:53.040524+00:00",
+  "mode": "SIMULATION",
+  "total_logical_nodes": 365,
+  "groups": {
+    "ANDROID": 100,
+    "LINUX": 100,
+    "LEGACY_INTEROPERABILITY": 100,
+    "COORDINATION_ANALYTICS": 65
+  },
+  "admitted_nodes": 0,
+  "successful_live_connections": "UNKNOWN",
+  "failed_live_connections": "UNKNOWN",
+  "production_authorized": false,
+  "result": "VIRTUAL_NODE_MANIFEST_CREATED"
+}
